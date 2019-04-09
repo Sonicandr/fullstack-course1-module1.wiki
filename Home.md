@@ -1,1 +1,1 @@
-[Wiki](https://github.com/jhu-ep-coursera/fullstack-course1-module1.wiki.git)
+[Wiki](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki)
